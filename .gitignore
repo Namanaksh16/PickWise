@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+.venv-backend/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+migrations/versions/__pycache__/
+backend/migrations/versions/__pycache__/
+
+# Local database files
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/*.sqlite3
+*.db
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+frontend/next-env.d.ts
+npm-debug.log*
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
